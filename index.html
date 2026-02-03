@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Зелёный город Атырау — пункты сортировки</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="hero__tag">Город Атырау, Казахстан</p>
+        <h1>Зелёный город Атырау</h1>
+        <p>
+          Учимся заботиться о природе вместе! На этой странице собраны точки, где можно
+          сдать вторсырьё: бумагу, пластик, стекло и металл.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="#points">Посмотреть точки</a>
+          <a class="button button--ghost" href="#how">Как сортировать</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <h2>Почему сортировка важна?</h2>
+        <ul>
+          <li>Меньше мусора попадает на свалки.</li>
+          <li>Экономятся природные ресурсы.</li>
+          <li>Чище воздух и вода в нашем городе.</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="map" id="points">
+        <div class="map__info">
+          <h2>Карта пунктов приёма</h2>
+          <p>
+            Нажмите на метку, чтобы открыть ссылку с адресом. Все точки расположены
+            в городе Атырау.
+          </p>
+          <div class="map__legend">
+            <span><strong>●</strong> Бумага</span>
+            <span><strong>●</strong> Пластик</span>
+            <span><strong>●</strong> Стекло</span>
+            <span><strong>●</strong> Металл</span>
+          </div>
+        </div>
+
+        <div class="map__frame" role="img" aria-label="Карта города Атырау с точками сортировки">
+          <img
+            src="https://staticmap.openstreetmap.de/staticmap.php?center=47.095,51.923&zoom=12&size=900x520&maptype=mapnik"
+            alt="Карта Атырау"
+          />
+          <a
+            class="map__marker map__marker--paper"
+            href="https://yandex.kz/maps/" target="_blank" rel="noreferrer"
+            style="top: 26%; left: 42%;"
+          >
+            <span>Школа №20</span>
+          </a>
+          <a
+            class="map__marker map__marker--plastic"
+            href="https://yandex.kz/maps/" target="_blank" rel="noreferrer"
+            style="top: 45%; left: 58%;"
+          >
+            <span>Эко-бокс «Жайык»</span>
+          </a>
+          <a
+            class="map__marker map__marker--glass"
+            href="https://yandex.kz/maps/" target="_blank" rel="noreferrer"
+            style="top: 58%; left: 36%;"
+          >
+            <span>ТЦ «North»</span>
+          </a>
+          <a
+            class="map__marker map__marker--metal"
+            href="https://yandex.kz/maps/" target="_blank" rel="noreferrer"
+            style="top: 35%; left: 68%;"
+          >
+            <span>Пункт «Сары»</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="points" aria-labelledby="points-title">
+        <h2 id="points-title">Список точек</h2>
+        <div class="points__grid">
+          <article class="point">
+            <h3>Школа №20</h3>
+            <p>Ул. Азаттык, 15</p>
+            <p class="point__note">Принимают: бумагу, картон, пластиковые бутылки.</p>
+          </article>
+          <article class="point">
+            <h3>Эко-бокс «Жайык»</h3>
+            <p>Проспект Сатпаева, 27</p>
+            <p class="point__note">Принимают: пластик, алюминиевые банки.</p>
+          </article>
+          <article class="point">
+            <h3>ТЦ «North»</h3>
+            <p>Ул. Курмангазы, 8</p>
+            <p class="point__note">Принимают: стекло, бумагу, пластик.</p>
+          </article>
+          <article class="point">
+            <h3>Пункт «Сары»</h3>
+            <p>Мкр. Алмагуль, 14</p>
+            <p class="point__note">Принимают: металл, картон.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <h2>Как сортировать дома</h2>
+        <div class="how__steps">
+          <div>
+            <h3>1. Отделите сухие отходы</h3>
+            <p>Промойте бутылки и банки, высушите бумагу.</p>
+          </div>
+          <div>
+            <h3>2. Сложите отдельно</h3>
+            <p>Держите дома 3–4 коробки для разных видов вторсырья.</p>
+          </div>
+          <div>
+            <h3>3. Принесите в пункт</h3>
+            <p>Используйте карту и список точек выше.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Проект для школьников: «Зелёный город Атырау». Хотите добавить новую точку? Напишите
+        нам по адресу: green-city@school.kz.
+      </p>
+    </footer>
+  </body>
+</html>
